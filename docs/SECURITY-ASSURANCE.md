@@ -16,7 +16,7 @@ This document states what users of the Enterprise Readiness skill can and cannot
 | Checkpoints | `skills/enterprise-readiness/checkpoints.yaml` | Only when an assessment tool runs them: 8 `command` and 4 `script` checkpoints are shell code executed in the assessed project. |
 | Verification scripts | `skills/enterprise-readiness/scripts/*.sh` | Yes, on the user's machine, with the user's privileges, in the project being assessed. |
 | Badge submission | `skills/enterprise-readiness/scripts/submit-badges.py` | Yes. It sends form data to bestpractices.dev with the user's session cookie. |
-| Development scripts | `Build/`, `scripts/verify-harness.sh`, `tests/` | Yes, for maintainers. The npm package contains `scripts/` but not `Build/` or `tests/` (`files` in `package.json`); Composer and git installs contain the whole repository. |
+| Development scripts | `Build/`, `tests/` | Yes, for maintainers. The npm package contains neither (`files` in `package.json`); Composer and git installs contain the whole repository. |
 
 ## Actors and data flow
 
