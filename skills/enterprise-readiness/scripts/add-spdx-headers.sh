@@ -1,6 +1,6 @@
 #!/bin/bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # add-spdx-headers.sh - Add SPDX license headers to source files
 # Usage: ./add-spdx-headers.sh [LICENSE] [COPYRIGHT_HOLDER]
 #   LICENSE           SPDX identifier, e.g. MIT or Apache-2.0 (default: MIT)

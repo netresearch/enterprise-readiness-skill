@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Behaviour tests for skills/enterprise-readiness/scripts/check-branch-coverage.sh.
 # A stub `go` on PATH stands in for `go test` and `go tool cover`; its

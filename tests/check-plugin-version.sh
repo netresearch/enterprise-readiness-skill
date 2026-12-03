@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Behaviour tests for Build/Scripts/check-plugin-version.sh, which the pre-push
 # hook runs: a semver tag at HEAD must match .claude-plugin/plugin.json.

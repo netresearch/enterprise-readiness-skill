@@ -2,9 +2,9 @@
   "name": "@netresearch/enterprise-readiness-skill",
   "version": "0.0.0-source",
   "private": true,
-  "description": "Netresearch AI skill for enterprise security assessment, SLSA compliance and quality automation.",
+  "description": "Lufox AI skill for enterprise security assessment, SLSA compliance and quality automation.",
   "license": "(MIT AND CC-BY-SA-4.0)",
-  "author": "Netresearch DTT GmbH (https://www.netresearch.de/)",
+  "author": "Lufox Digital GmbH (https://www.lufox.de/)",
   "homepage": "https://github.com/netresearch/enterprise-readiness-skill",
   "repository": {
     "type": "git",
