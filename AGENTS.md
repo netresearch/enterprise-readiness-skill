@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-SA-4.0 -->
-<!-- SPDX-FileCopyrightText: Netresearch DTT GmbH -->
+<!-- SPDX-FileCopyrightText: Lufox Digital GmbH -->
 
 # Enterprise Readiness Skill
 
@@ -60,7 +60,7 @@ No Makefile; `package.json` serves npm distribution (its `prepare` script instal
 5. **ALWAYS** include `https://` URLs in badge justification text
 6. **NEVER** URL-decode session cookies when submitting badge data
 7. Dual license: code = MIT, content = CC-BY-SA-4.0
-8. Entity name: "Netresearch DTT GmbH" (not old company name)
+8. Entity name: "Lufox Digital GmbH" (not old company name)
 
 ## References
 

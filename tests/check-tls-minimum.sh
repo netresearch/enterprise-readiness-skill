@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Behaviour tests for skills/enterprise-readiness/scripts/check-tls-minimum.sh.
 # Each case scans a directory holding one fixture file.

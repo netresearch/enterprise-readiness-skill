@@ -1,6 +1,6 @@
 # shellcheck shell=bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Shared helpers for the behaviour tests in tests/*.sh. Sourced, not run:
 # the .bash extension keeps it out of the tests/**/*.sh glob that CI executes.

@@ -1,6 +1,6 @@
 #!/bin/bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # check-coverage-threshold.sh - Validate test coverage meets requirements
 # Usage: ./check-coverage-threshold.sh [THRESHOLD] [COVERAGE_FILE]
 #   THRESHOLD      required coverage in percent (default: 80)

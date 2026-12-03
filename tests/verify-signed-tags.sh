@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Behaviour tests for skills/enterprise-readiness/scripts/verify-signed-tags.sh.
 # Signed tags are made with an SSH key and a GnuPG key generated for the test

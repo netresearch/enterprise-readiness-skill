@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 #
 # Behaviour tests for skills/enterprise-readiness/scripts/verify-badge-criteria.sh.
 # The script reports a score and exits 0 for every valid level; only an

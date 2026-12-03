@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 """Behaviour tests for skills/enterprise-readiness/scripts/submit-badges.py.
 
 The tests replace the HTTP opener with a fake, so no request reaches

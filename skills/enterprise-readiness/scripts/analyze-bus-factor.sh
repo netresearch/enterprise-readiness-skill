@@ -1,6 +1,6 @@
 #!/bin/bash
 # SPDX-License-Identifier: MIT
-# SPDX-FileCopyrightText: Netresearch DTT GmbH
+# SPDX-FileCopyrightText: Lufox Digital GmbH
 # analyze-bus-factor.sh - Analyze commit distribution for bus factor assessment
 # Usage: ./analyze-bus-factor.sh [DAYS] [THRESHOLD]
 #   DAYS       period to analyse, in days (default: 365)
