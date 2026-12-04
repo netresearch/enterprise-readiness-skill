@@ -24,7 +24,7 @@ Assess and improve Supply-chain Levels for Software Artifacts (SLSA) compliance.
    grep -r "attest-build-provenance" .github/workflows/
    # Level 3 path: a job that `uses:` one of these org reusables, which check
    # out, build and attest inside themselves
-   grep -rE '^[[:space:]]*uses:[[:space:]]+netresearch/(\.github/\.github/workflows/(release-source-archive|release-go-app)|typo3-ci-workflows/\.github/workflows/release-typo3-extension)\.yml@' .github/workflows/
+   grep -rE '^[[:space:]]*uses:[[:space:]]+lufox-digital/(\.github/\.github/workflows/(release-source-archive|release-go-app)|typo3-ci-workflows/\.github/workflows/release-typo3-extension)\.yml@' .github/workflows/
 
    # Check for .intoto.jsonl in releases
    gh release view --json assets --jq '.assets[].name' | grep intoto

@@ -34,11 +34,11 @@ to the netresearch reusable workflow.
 
 | Capability | Dedicated file | Reusable-workflow alternative |
 |------------|----------------|-------------------------------|
-| CI | `ci.yml` | `uses: netresearch/typo3-ci-workflows/.github/workflows/ci.yml@…` |
-| CodeQL | `codeql.yml` | `uses: netresearch/.github/.github/workflows/codeql.yml@…` (or `github/codeql-action`) |
-| Scorecard | `scorecard.yml` | `uses: netresearch/.github/.github/workflows/scorecard.yml@…` (or `ossf/scorecard-action`) |
-| Dependency Review | `dependency-review.yml` | `uses: netresearch/.github/.github/workflows/dependency-review.yml@…` (or `actions/dependency-review-action`) |
-| Security (composer audit + SBOM) | `security.yml` | `uses: netresearch/typo3-ci-workflows/.github/workflows/security.yml@…` |
+| CI | `ci.yml` | `uses: lufox-digital/typo3-ci-workflows/.github/workflows/ci.yml@…` |
+| CodeQL | `codeql.yml` | `uses: lufox-digital/.github/.github/workflows/codeql.yml@…` (or `github/codeql-action`) |
+| Scorecard | `scorecard.yml` | `uses: lufox-digital/.github/.github/workflows/scorecard.yml@…` (or `ossf/scorecard-action`) |
+| Dependency Review | `dependency-review.yml` | `uses: lufox-digital/.github/.github/workflows/dependency-review.yml@…` (or `actions/dependency-review-action`) |
+| Security (composer audit + SBOM) | `security.yml` | `uses: lufox-digital/typo3-ci-workflows/.github/workflows/security.yml@…` |
 
 ## CI Must Include
 
