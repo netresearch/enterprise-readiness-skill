@@ -25,9 +25,18 @@ SCRIPT = (
 # Loading the script must not leave a __pycache__ directory among the shipped
 # scripts.
 sys.dont_write_bytecode = True
-_spec = importlib.util.spec_from_file_location("submit_badges", SCRIPT)
-sb = importlib.util.module_from_spec(_spec)
-_spec.loader.exec_module(sb)
+
+
+def load_script(path):
+    spec = importlib.util.spec_from_file_location("submit_badges", path)
+    if spec is None or spec.loader is None:
+        raise ImportError(f"cannot load script module from {path}")
+    module = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(module)
+    return module
+
+
+sb = load_script(SCRIPT)
 
 EDIT_PAGE = """
 <meta name="csrf-token" content="csrf-abc">
@@ -207,6 +216,13 @@ class LauncherTests(unittest.TestCase):
         metadata = tomllib.loads(block)
         self.assertEqual(metadata["requires-python"], ">=3.11")
         self.assertEqual(metadata["dependencies"], [])
+
+
+class LoadScriptTest(unittest.TestCase):
+    def test_a_path_without_a_python_loader_raises_import_error(self):
+        path = SCRIPT.with_suffix(".txt")
+        with self.assertRaisesRegex(ImportError, "submit-badges.txt"):
+            load_script(path)
 
 
 if __name__ == "__main__":
