@@ -8,7 +8,7 @@ compatibility: "Requires uv (runs the scripts on Python 3.11 or later), gh CLI, 
 metadata:
   author: Lufox Digital GmbH
   version: "4.20.1"
-  repository: https://github.com/netresearch/enterprise-readiness-skill
+  repository: https://github.com/lufox-digital/enterprise-readiness-skill
 allowed-tools: Bash(${CLAUDE_SKILL_DIR}/scripts/*) Bash(bash ${CLAUDE_SKILL_DIR}/scripts/*) Bash(gh:*) Bash(cosign:*) Read Write Glob Grep
 ---
 

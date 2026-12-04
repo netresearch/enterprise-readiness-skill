@@ -15,7 +15,7 @@ Assess and improve Supply-chain Levels for Software Artifacts (SLSA) compliance.
    Check for:
    - **Level 1**: Build process documented, provenance available
    - **Level 2**: Hosted build service, signed provenance
-   - **Level 3**: Hardened builds, non-falsifiable provenance. On GitHub: one reusable workflow the project cannot edit checks out, builds AND attests the artefact (at Netresearch `release-source-archive.yml`, `release-go-app.yml`, `release-typo3-extension.yml`), or slsa-github-generator does. `attest-build-provenance` in the project's own workflow is Level 2, and so is attesting in a reusable what the project built.
+   - **Level 3**: Hardened builds, non-falsifiable provenance. On GitHub: one reusable workflow the project cannot edit checks out, builds AND attests the artefact (at Lufox `release-source-archive.yml`, `release-go-app.yml`, `release-typo3-extension.yml`), or slsa-github-generator does. `attest-build-provenance` in the project's own workflow is Level 2, and so is attesting in a reusable what the project built.
 
 2. **Check provenance generation**
    ```bash

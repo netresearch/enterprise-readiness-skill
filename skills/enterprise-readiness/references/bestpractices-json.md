@@ -56,7 +56,7 @@ Criteria that can be derived mechanically, with the rule that proved reliable:
 | `version_unique`, `version_tags`, `version_semver` | SemVer tags |
 | `release_notes` | A changelog file (including `Documentation/Changelog/Index.rst` for TYPO3 extensions) that names the latest SemVer release |
 
-## Traps measured on the Netresearch rollout
+## Traps measured on the Lufox rollout
 
 The generator analysed 42 repositories — every Go module and TYPO3 extension in the organisation — and 33 of them received the file; the other nine are mirror or patch forks (see *Forks are two different things* below). Most produced a wrong or overbroad file before hand sampling or a CodeRabbit review caught it; two misled a review or the rollout itself instead of a file; the last three were checked before the first file was written.
 
@@ -78,7 +78,7 @@ The generator analysed 42 repositories — every Go module and TYPO3 extension i
 
 ## Check the generated files against the registry
 
-For every repository that already has a badge project, compare each proposed `Met` with the registry's stored value (`/projects/{ID}.json`, no locale prefix, with a cache buster — see `badge-submission-api.md` § *API Response Caching*). This is an independent count: the registry was filled by people, the file by rules. On the Netresearch rollout 204 claims agreed, 11 met blank fields in an unfinished project, and the one disagreement was the changelog case above.
+For every repository that already has a badge project, compare each proposed `Met` with the registry's stored value (`/projects/{ID}.json`, no locale prefix, with a cache buster — see `badge-submission-api.md` § *API Response Caching*). This is an independent count: the registry was filled by people, the file by rules. On the Lufox rollout 204 claims agreed, 11 met blank fields in an unfinished project, and the one disagreement was the changelog case above.
 
 A registry check cannot see a repository without a badge project, which is where the two security-policy false positives — `docs/security.md` and the security guide without a channel — sat. Sample those by hand: pick a few claims per criterion and open the cited file.
 
@@ -88,4 +88,4 @@ A `pr-status.sh --watch` per pull request polls GraphQL every 20 seconds by defa
 
 ## Finding the projects
 
-`GET https://www.bestpractices.dev/projects.json?url=<repo-url>` returns the badge projects registered for a repository. Search the registry rather than the README: two of eleven Netresearch projects existed without a README badge.
+`GET https://www.bestpractices.dev/projects.json?url=<repo-url>` returns the badge projects registered for a repository. Search the registry rather than the README: two of eleven Lufox projects existed without a README badge.
