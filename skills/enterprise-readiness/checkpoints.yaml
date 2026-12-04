@@ -112,7 +112,7 @@ mechanical:
     severity: error
     desc: "When present, root .bestpractices.json must be usable UTF-8 JSON with unique paired fields, supported statuses, bounded size and HTTPS evidence; ER-75 checks applicability and meaning"
     provenance: org-policy
-    source: https://github.com/netresearch/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/references/bestpractices-json.md
+    source: https://github.com/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/references/bestpractices-json.md
     learning_id: retro-20261018-bestpractices-standard
 
   - id: ER-04
@@ -143,7 +143,7 @@ mechanical:
   # that order, read by detectConfigFile() in
   # lib/workers/repository/init/merge.ts; the `package.json` key is not
   # checked); a repository that uses Renovate instead of Dependabot — the
-  # Netresearch default, via `local>lufox-digital/renovate-config` — has no
+  # Lufox default, via `local>lufox-digital/renovate-config` — has no
   # .github/dependabot.yml and was reported as unmonitored.
   #
   # Renovate enables every manager (composer, npm, gomod, pip_requirements,
@@ -671,7 +671,7 @@ llm_reviews:
     severity: error
     desc: "Maintained public projects must carry evidence-backed root .bestpractices.json; assess applicability, current criterion meaning and registry state independently"
     provenance: org-policy
-    source: https://github.com/netresearch/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/references/bestpractices-json.md
+    source: https://github.com/lufox-digital/enterprise-readiness-skill/blob/main/skills/enterprise-readiness/references/bestpractices-json.md
     learning_id: retro-20261018-bestpractices-standard
     prompt: |
       Establish whether this is a maintained public project. Exclude private
@@ -1170,4 +1170,4 @@ llm_reviews:
       - scope
     desc: Review declared formal assurances against native evidence and their scope
     provenance: regression
-    source: https://github.com/netresearch/t3x-nr-vault/pull/480
+    source: https://github.com/lufox-digital/t3x-nr-vault/pull/480

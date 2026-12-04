@@ -20,7 +20,7 @@
         "ai-agent-skill": "skills/enterprise-readiness/SKILL.md"
     },
     "support": {
-        "issues": "https://github.com/netresearch/enterprise-readiness-skill/issues",
-        "source": "https://github.com/netresearch/enterprise-readiness-skill"
+        "issues": "https://github.com/lufox-digital/enterprise-readiness-skill/issues",
+        "source": "https://github.com/lufox-digital/enterprise-readiness-skill"
     }
 }

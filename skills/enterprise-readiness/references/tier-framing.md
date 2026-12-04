@@ -7,7 +7,7 @@ This skill is the **high-stakes end** of the verification spectrum. Lower-stakes
 
 ## Ask before applying
 
-If the project being assessed does not yet ship to customers or production-grade infrastructure, ask the user **what target tier they want** before applying the full checklist. Applying enterprise-grade controls to a prototype is wasted work — and worse, it trains the team to ignore the report. That is the same failure mode the [`automated-assessment` skill](https://github.com/netresearch/automated-assessment-skill/blob/main/skills/automated-assessment/references/calibration.md) calls *calibration debt*: a noisy report nobody acts on costs CI time AND erodes trust in the next genuine signal.
+If the project being assessed does not yet ship to customers or production-grade infrastructure, ask the user **what target tier they want** before applying the full checklist. Applying enterprise-grade controls to a prototype is wasted work — and worse, it trains the team to ignore the report. That is the same failure mode the [`automated-assessment` skill](https://github.com/lufox-digital/automated-assessment-skill/blob/main/skills/automated-assessment/references/calibration.md) calls *calibration debt*: a noisy report nobody acts on costs CI time AND erodes trust in the next genuine signal.
 
 ## What "tier" means here
 
