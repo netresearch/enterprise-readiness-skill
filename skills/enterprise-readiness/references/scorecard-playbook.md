@@ -63,7 +63,7 @@ gh api repos/OWNER/REPO/rulesets/RULESET_ID -X PUT --input - <<'EOF'
 EOF
 ```
 
-> **`require_last_push_approval` MUST be `false` with merge queues.** The merge queue creates a new merge commit (a new "push") which dismisses the existing approval. The auto-approve bot cannot re-approve within the merge queue context, permanently blocking PRs. Verified on [netresearch/ofelia#543](https://github.com/lufox-digital/ofelia/pull/543).
+> **`require_last_push_approval` MUST be `false` with merge queues.** The merge queue creates a new merge commit (a new "push") which dismisses the existing approval. The auto-approve bot cannot re-approve within the merge queue context, permanently blocking PRs. Verified on [lufox-digital/ofelia#543](https://github.com/lufox-digital/ofelia/pull/543).
 
 **Release branch ruleset** (e.g., `TYPO3_*`, `release/*`):
 
